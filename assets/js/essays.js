@@ -1,6 +1,18 @@
 /* Published essays, newest first. Maintained by publish_essay.py — do not hand-edit the JSON shape. */
 window.ESSAYS = [
  {
+  "id": 117,
+  "tag": "Finance",
+  "date": "November 28, 2026",
+  "title": "A Membership Price Is a Bet on Utilization",
+  "body": [
+   "For Jet Rose, a European private aviation broker looking at the Americas, part of my work was a membership framework priced at ninety-nine dollars a month. The number looks like a marketing decision, and partly it is. But underneath, any membership price is a forecast about how often members will use what they pay for. Getting that forecast wrong in either direction breaks the economics, just in different ways.",
+   "If members use the service less than expected, the membership is profitable but fragile. People eventually notice they are paying for something they rarely touch, and churn arrives all at once at renewal. If they use it more than expected, every benefit tied to the membership becomes a cost that scales faster than the fee. The sweet spot is a price that feels like a bargain to the members who generate the most revenue elsewhere.",
+   "That is why I framed the membership as an acquisition and retention tool rather than a revenue line. For a broker, the fee matters far less than whether members route their charter bookings through the firm instead of shopping each trip. A modest monthly price lowers the barrier to trying the relationship, and the real value shows up in booking frequency and lifetime spend, which is what a self-funded growth model has to be built around.",
+   "The general lesson is that subscription pricing hides a usage assumption, and that assumption deserves as much scrutiny as the price. When I look at any company that leans on memberships, from gyms to software, I now ask the same question: who is subsidizing whom? Heavy users are usually subsidized by light ones. The business works only as long as that mix holds, and nothing on the pricing page tells you whether it will."
+  ]
+ },
+ {
   "id": 116,
   "tag": "Finance",
   "date": "November 27, 2026",
