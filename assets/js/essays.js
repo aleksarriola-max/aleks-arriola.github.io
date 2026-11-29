@@ -1,6 +1,18 @@
 /* Published essays, newest first. Maintained by publish_essay.py — do not hand-edit the JSON shape. */
 window.ESSAYS = [
  {
+  "id": 118,
+  "tag": "Finance",
+  "date": "November 29, 2026",
+  "title": "Payback Period Is the Number Operators Actually Believe",
+  "body": [
+   "In my AeroShield engagement, a deeptech manufacturer scaling from six to three hundred units a week, the analysis produced several financial measures. The one that mattered in conversation was the simplest: roughly twelve-month payback on fixing the main production bottleneck, against forty to eighty thousand dollars a year in projected savings. Finance textbooks treat payback as a crude cousin of net present value. In the room with operators, it was the only number anyone repeated.",
+   "I used to think that was a lack of sophistication. Now I think it reflects a different kind of risk. A growing manufacturer faces enormous uncertainty about next year, let alone year five. A discounted cash flow that depends on distant savings asks the operator to trust a forecast they know is fragile. Payback asks a narrower question: how soon do we get our money back? That question only depends on the near term they can actually see.",
+   "Payback has real flaws. It ignores everything after the break-even point and treats a dollar in month eleven the same as a dollar in month one. For long-lived projects, it can reject good investments. But for a company changing as fast as AeroShield, the near term is the only period where estimates are trustworthy, and an analysis built on what the team believes beats a more elegant one built on numbers nobody will defend.",
+   "What I took from this is that the right metric depends on who has to act on it. Net present value is the correct theory, but a decision is only as good as the confidence of the people executing it. When I present analysis now, I lead with the measure the decision maker already trusts, then use the more complete measures to confirm it rather than to replace it."
+  ]
+ },
+ {
   "id": 117,
   "tag": "Finance",
   "date": "November 28, 2026",
