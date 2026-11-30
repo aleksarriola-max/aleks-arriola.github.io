@@ -1,6 +1,18 @@
 /* Published essays, newest first. Maintained by publish_essay.py — do not hand-edit the JSON shape. */
 window.ESSAYS = [
  {
+  "id": 119,
+  "tag": "Finance",
+  "date": "November 30, 2026",
+  "title": "Software Buyouts Live or Die on Retention",
+  "body": [
+   "Working through the Vista Equity Partners simulation pushed me to look at private equity from the software side, where the logic differs from the classic buyout. In a traditional leveraged buyout, the debt is serviced by stable cash flows from physical assets or mature operations. In software, the asset is a base of customers who renew each year. If they stop renewing, the cash flow that supports the debt disappears faster than any factory could close.",
+   "That is why net revenue retention matters more than almost any other figure in a software deal. A business that keeps every customer and expands what they spend can grow without adding a single new logo. A business that loses a fifth of its revenue base each year has to replace that before it can grow at all, and every replacement costs sales and marketing spending that a leveraged balance sheet can rarely afford.",
+   "The operating playbook follows from this. Much of the value creation in software private equity comes from pricing discipline, reduced churn and better account management, rather than cost cutting alone. Cutting costs in a business where the product is maintained by people can damage retention, which then damages the cash flow the whole capital structure depends on. The careful sponsors I read about treat retention as the asset they are actually buying.",
+   "When I model any subscription business now, I start with a cohort view rather than a revenue line. How much of last year’s revenue is still here, and how much did the survivors expand? Those two numbers tell me more about durability than the growth rate does. A growth rate can be bought with marketing spend. Retention has to be earned by the product, and it is much harder to fake."
+  ]
+ },
+ {
   "id": 118,
   "tag": "Finance",
   "date": "November 29, 2026",
