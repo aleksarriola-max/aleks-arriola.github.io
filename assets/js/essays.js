@@ -1,6 +1,18 @@
 /* Published essays, newest first. Maintained by publish_essay.py — do not hand-edit the JSON shape. */
 window.ESSAYS = [
  {
+  "id": 120,
+  "tag": "Finance",
+  "date": "November 30, 2026",
+  "title": "Payment Networks Are Priced Like Toll Roads for a Reason",
+  "body": [
+   "The Mastercard simulation was my first close look at how a card network actually makes money, and it reframed how I think about the valuation multiples these businesses command. A network does not lend money or carry most of the credit risk on a card. It charges small fees on an enormous flow of transactions it sits between. That position looks much more like a toll road than like a bank, and the market prices it accordingly.",
+   "The economics come from scale on both sides. Merchants accept a card because cardholders carry it, and issuers promote it because merchants accept it. Once that loop is established, a new entrant has to win both sides at once, which is extraordinarily expensive. Most of the network’s costs are fixed technology and brand spending, so each additional transaction adds revenue at very high incremental margins. Growth falls almost straight to operating income.",
+   "The risks are different from the ones I would watch at a bank. Credit cycles matter less than regulation, which can cap fees directly, and alternative payment rails, which can route around the network entirely. When I think about the long-term multiple, I ask how exposed the toll is to a policymaker deciding it is too high, and how many transactions could move to rails where the network takes no cut at all.",
+   "What I took from the exercise is that business model shapes valuation more than sector labels do. A payment network and a retail bank are both called financials, but one carries balance sheet risk and the other mostly carries regulatory and competitive risk. Valuing them with the same toolkit gives misleading answers. The first question for any company should be where its cash actually comes from, not which index it sits in."
+  ]
+ },
+ {
   "id": 119,
   "tag": "Finance",
   "date": "November 30, 2026",

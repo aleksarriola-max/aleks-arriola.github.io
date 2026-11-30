@@ -6,7 +6,15 @@
 <description>Essays on AI systems, quantitative finance, and building at their intersection.</description>
 <language>en-us</language>
 <atom:link href="https://aleksarriola-max.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 30 Nov 2026 01:08:47 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 21:48:44 +0000</lastBuildDate>
+<item>
+<title>Payment Networks Are Priced Like Toll Roads for a Reason</title>
+<link>https://aleksarriola-max.github.io/#essay-120</link>
+<guid isPermaLink="false">essay-120</guid>
+<category>Finance</category>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>The Mastercard simulation was my first close look at how a card network actually makes money, and it reframed how I think about the valuation multiples these businesses command. A network does not lend money or carry most of the credit risk on a card. It charges small fees on an enormous flow of tra</description>
+</item>
 <item>
 <title>Software Buyouts Live or Die on Retention</title>
 <link>https://aleksarriola-max.github.io/#essay-119</link>
