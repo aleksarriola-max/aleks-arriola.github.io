@@ -6,7 +6,15 @@
 <description>Essays on AI systems, quantitative finance, and building at their intersection.</description>
 <language>en-us</language>
 <atom:link href="https://aleksarriola-max.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 30 Nov 2026 21:48:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 06:21:08 +0000</lastBuildDate>
+<item>
+<title>No Signal Never Means Nobody</title>
+<link>https://aleksarriola-max.github.io/#essay-121</link>
+<guid isPermaLink="false">essay-121</guid>
+<category>AI Systems</category>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+<description>At the Dell and NVIDIA Local AI Hackathon, our team built Lifeline, a triage and dispatch system for post-earthquake search and rescue. The rule I remember most from that day is a sentence we put directly on the interface: no signal never means nobody. Some collapsed structures in the demo had no li</description>
+</item>
 <item>
 <title>Payment Networks Are Priced Like Toll Roads for a Reason</title>
 <link>https://aleksarriola-max.github.io/#essay-120</link>

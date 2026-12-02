@@ -1,6 +1,18 @@
 /* Published essays, newest first. Maintained by publish_essay.py — do not hand-edit the JSON shape. */
 window.ESSAYS = [
  {
+  "id": 121,
+  "tag": "AI Systems",
+  "date": "December 2, 2026",
+  "title": "No Signal Never Means Nobody",
+  "body": [
+   "At the Dell and NVIDIA Local AI Hackathon, our team built Lifeline, a triage and dispatch system for post-earthquake search and rescue. The rule I remember most from that day is a sentence we put directly on the interface: no signal never means nobody. Some collapsed structures in the demo had no life-sign reading at all. The easy engineering choice would have been to rank them at the bottom. We kept them in the queue instead.",
+   "The reason is that missing data and negative data are different things, and most systems quietly treat them as the same. A sensor that reads nothing may be broken, out of range, or blocked by rubble. A score computed from absent inputs looks just as precise as one computed from real readings, and that false precision is dangerous when the decision is where to send a rescue team. So Lifeline marked those structures visibly rather than burying them.",
+   "This pattern shows up in nearly every AI system I have built since. A retrieval step that finds no documents is not evidence that the answer is no. A financial model with a missing line item is not a company with zero of that item. When a pipeline converts absence into a default value, it destroys information the human downstream needed. The fix is usually simple: carry a flag for unknown all the way to the interface.",
+   "I think honest handling of missing data is one of the clearest tests of whether a system was designed for real use. Demos run on complete inputs. Reality arrives with gaps, and the gaps are often concentrated exactly where the stakes are highest. A system that shows its blind spots lets a person compensate for them. A system that hides them invites confident decisions built on nothing at all."
+  ]
+ },
+ {
   "id": 120,
   "tag": "Finance",
   "date": "November 30, 2026",
