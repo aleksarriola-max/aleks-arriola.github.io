@@ -1,6 +1,18 @@
 /* Published essays, newest first. Maintained by publish_essay.py — do not hand-edit the JSON shape. */
 window.ESSAYS = [
  {
+  "id": 122,
+  "tag": "AI Systems",
+  "date": "December 3, 2026",
+  "title": "Let the Solver Solve and the Model Explain",
+  "body": [
+   "Lifeline, the search-and-rescue system my team built at the Dell and NVIDIA Local AI Hackathon, had two very different kinds of reasoning inside it. One part estimated survivor likelihood for each collapsed structure from damage grading and satellite imagery. The other part turned that ranking into dispatch plans for multiple teams. We did not ask a language model to do the routing. We used Google OR-Tools, a constrained optimization solver, and that separation was one of our best decisions.",
+   "Routing vehicles under constraints is a problem with decades of mathematics behind it. A solver respects every constraint you give it, produces the same answer from the same inputs, and can tell you when no feasible plan exists. A language model asked to do the same thing will produce something that looks like a plan, may quietly violate a constraint, and will never tell you it failed. For dispatch, that difference is not academic.",
+   "Where the model earns its place is in the parts that require interpretation and communication: summarizing why a structure ranks highly, flagging which inputs are live versus simulated, and presenting a plan so a human commander can review and authorize it quickly. That division of labor let each component do what it is reliable at. The solver handled feasibility. The model handled explanation. The human handled the decision.",
+   "I now start every AI project by asking which parts of the problem already have a correct algorithm. Scheduling, routing, matching under constraints and arithmetic all do. Those parts should go to code that is provably right, and the model should sit around them as an interface rather than inside them as an engine. The result is less impressive in a demo and far more trustworthy when it matters."
+  ]
+ },
+ {
   "id": 121,
   "tag": "AI Systems",
   "date": "December 2, 2026",

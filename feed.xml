@@ -6,7 +6,15 @@
 <description>Essays on AI systems, quantitative finance, and building at their intersection.</description>
 <language>en-us</language>
 <atom:link href="https://aleksarriola-max.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 02 Dec 2026 06:21:08 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 10:50:50 +0000</lastBuildDate>
+<item>
+<title>Let the Solver Solve and the Model Explain</title>
+<link>https://aleksarriola-max.github.io/#essay-122</link>
+<guid isPermaLink="false">essay-122</guid>
+<category>AI Systems</category>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<description>Lifeline, the search-and-rescue system my team built at the Dell and NVIDIA Local AI Hackathon, had two very different kinds of reasoning inside it. One part estimated survivor likelihood for each collapsed structure from damage grading and satellite imagery. The other part turned that ranking into </description>
+</item>
 <item>
 <title>No Signal Never Means Nobody</title>
 <link>https://aleksarriola-max.github.io/#essay-121</link>
