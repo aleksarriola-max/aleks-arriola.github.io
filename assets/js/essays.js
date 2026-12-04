@@ -1,6 +1,18 @@
 /* Published essays, newest first. Maintained by publish_essay.py — do not hand-edit the JSON shape. */
 window.ESSAYS = [
  {
+  "id": 123,
+  "tag": "AI Systems",
+  "date": "December 4, 2026",
+  "title": "A Skeptic Agent Is Worth Its Extra Cost",
+  "body": [
+   "Tallyhound, the open-source audit console I built for accounts payable, has an agent whose only job is to disagree. After the rules and the finding agents propose an issue, a Skeptic agent tries to disprove it, looking for the innocent explanation: the duplicate that is actually a split shipment, the odd vendor that is a legitimate new supplier. Only findings that survive the Skeptic reach the person who makes the decision.",
+   "Adding it felt wasteful at first. Every finding now costs an extra model call, and the Skeptic sometimes kills findings that were correct. But the alternative was worse. An audit tool that produces too many false positives trains its users to ignore it, and once a reviewer starts clicking through alerts without reading them, the tool is worse than nothing. Precision is not a nice-to-have in auditing. It is what keeps human attention available for the real issues.",
+   "The design works because the Skeptic has a different objective from the finder. A single agent asked to find problems and also double-check itself tends to defend its own output. A second agent rewarded for finding flaws approaches the same evidence with the opposite bias, and the tension between them produces a better filter than either alone. It is the same reason audit firms separate preparers from reviewers.",
+   "I think adversarial review is underused in agent design. Teams invest heavily in making generators better and very little in making critics sharper. Yet in most business workflows, the cost of a wrong output is much higher than the cost of a missed one, because a wrong output consumes someone’s time and erodes trust. Spending compute to say less, but say it with more confidence, is usually a good trade."
+  ]
+ },
+ {
   "id": 122,
   "tag": "AI Systems",
   "date": "December 3, 2026",
